@@ -4,6 +4,7 @@ import { IoSearch } from "react-icons/io5";
 import { IoBagCheckOutline } from "react-icons/io5";
 import { dataContext } from '../context/UserContext';
 import { food_items } from '../food';
+import Nav from '../components/nav'
 
 function Nav() {
     let{input,setInput,Cate,setCate,showCart,setShowCart}=useContext(dataContext)
